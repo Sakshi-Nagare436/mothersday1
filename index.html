@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Mother's Day MUMMY❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe4ec);
+            overflow-x:hidden;
+            color:#444;
+        }
+
+        /* Navbar */
+
+        header{
+            position:fixed;
+            top:0;
+            width:100%;
+            z-index:1000;
+            background:rgba(255,255,255,0.7);
+            backdrop-filter:blur(10px);
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 8%;
+        }
+
+        nav h2{
+            color:#ff2e63;
+            font-family:'Dancing Script',cursive;
+            font-size:40px;
+        }
+
+        nav ul{
+            display:flex;
+            gap:30px;
+            list-style:none;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#444;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#ff2e63;
+        }
+
+        /* Hero */
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:60px;
+            padding:140px 10%;
+        }
+
+        .hero-text{
+            max-width:600px;
+        }
+
+        .hero-text h1{
+            font-size:75px;
+            color:#ff2e63;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:22px;
+            line-height:1.8;
+            margin-bottom:30px;
+        }
+
+        .hero-image img{
+            width:420px;
+            height:520px;
+            object-fit:cover;
+            border-radius:30px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        button{
+            padding:15px 35px;
+            border:none;
+            border-radius:40px;
+            background:#ff2e63;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.4s;
+        }
+
+        button:hover{
+            transform:scale(1.08);
+        }
+
+        #loveText,
+        #finalText{
+            margin-top:20px;
+            color:#ff2e63;
+            font-size:28px;
+        }
+
+        /* About */
+
+        .about{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:60px;
+            padding:100px 10%;
+        }
+
+        .about-image img{
+            width:400px;
+            height:500px;
+            object-fit:cover;
+            border-radius:30px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .about-text{
+            max-width:600px;
+        }
+
+        .about-text h2{
+            font-size:55px;
+            color:#ff2e63;
+            margin-bottom:20px;
+        }
+
+        .about-text p{
+            font-size:22px;
+            line-height:1.9;
+        }
+
+        /* Poems */
+
+        .poem-section{
+            padding:100px 10%;
+        }
+
+        .poem-section h2{
+            text-align:center;
+            font-size:60px;
+            color:#ff2e63;
+            margin-bottom:70px;
+        }
+
+        .poem-card{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:50px;
+            margin-bottom:80px;
+            background:white;
+            padding:40px;
+            border-radius:35px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .reverse{
+            flex-direction:row-reverse;
+        }
+
+        .poem-image img{
+            width:350px;
+            height:450px;
+            object-fit:cover;
+            border-radius:25px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .poem-content{
+            max-width:650px;
+        }
+
+        .poem-content h3{
+            font-size:42px;
+            color:#ff2e63;
+            margin-bottom:20px;
+        }
+
+        .poem-content p{
+            font-size:22px;
+            line-height:2;
+        }
+
+        /* Gallery */
+
+        .gallery{
+            padding:100px 10%;
+            text-align:center;
+        }
+
+        .gallery h2{
+            font-size:60px;
+            color:#ff2e63;
+            margin-bottom:50px;
+        }
+
+        .gallery-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .gallery-grid img{
+            width:100%;
+            height:320px;
+            object-fit:cover;
+            border-radius:25px;
+            transition:0.4s;
+            cursor:pointer;
+            box-shadow:0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .gallery-grid img:hover{
+            transform:scale(1.05);
+        }
+
+        /* Message */
+
+        .message-section{
+            padding:100px 10%;
+            display:flex;
+            justify-content:center;
+        }
+
+        .message-card{
+            max-width:850px;
+            background:white;
+            padding:60px;
+            border-radius:35px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .message-card h2{
+            font-size:55px;
+            color:#ff2e63;
+            margin-bottom:20px;
+        }
+
+        .message-card p{
+            font-size:22px;
+            line-height:2;
+            margin-bottom:30px;
+        }
+
+        /* Footer */
+
+        footer{
+            text-align:center;
+            padding:30px;
+            font-size:22px;
+            color:#ff2e63;
+            font-weight:bold;
+        }
+
+        /* Floating Hearts */
+
+        .floating-hearts{
+            position:fixed;
+            width:100%;
+            height:100%;
+            pointer-events:none;
+            overflow:hidden;
+        }
+
+        .heart{
+            position:absolute;
+            font-size:30px;
+            animation:float 7s linear infinite;
+        }
+
+        @keyframes float{
+
+            0%{
+                transform:translateY(100vh);
+                opacity:0;
+            }
+
+            100%{
+                transform:translateY(-100vh);
+                opacity:1;
+            }
+
+        }
+
+        /* Mobile */
+
+        @media(max-width:900px){
+
+            .hero,
+            .about,
+            .poem-card,
+            .reverse{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero-text h1{
+                font-size:50px;
+            }
+
+            .about-text h2,
+            .gallery h2,
+            .poem-section h2,
+            .message-card h2{
+                font-size:40px;
+            }
+
+            .hero-image img,
+            .about-image img,
+            .poem-image img{
+                width:100%;
+                height:auto;
+            }
+
+            nav ul{
+                display:none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="floating-hearts"></div>
+
+<!-- Navbar -->
+
+<header>
+
+    <nav>
+
+        <h2>For My Mom ❤️</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#poem">Poems</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#message">Message</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h1>Happy Mother's Day 💖</h1>
+
+        <p>
+            Mom, your love makes every moment beautiful.
+            Thank you for always being my strength,
+            my guide and my happiness.
+        </p>
+
+        <button onclick="showLove()">Special Surprise 🎁</button>
+
+        <h3 id="loveText"></h3>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="redsareecute.jpeg">
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+
+        <img src="purplesaree.jpeg">
+
+    </div>
+
+    <div class="about-text">
+
+        <h2>My Superhero Mom 🌸</h2>
+
+        <p>
+            You taught me kindness, strength and love.
+            Every smile of yours lights up my world.
+            No words can describe how thankful I am
+            to have you in my life.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Poems -->
+
+<section class="poem-section" id="poem">
+
+    <h2>Poems For Mom 💕</h2>
+
+    <!-- English -->
+
+    <div class="poem-card">
+
+        <div class="poem-image">
+            <img src="orangesaree.jpeg">
+        </div>
+
+        <div class="poem-content">
+
+            <h3>💖 MUMMY 💖</h3>
+
+            <p>
+                Your hug feels warm like morning light,<br>
+                Your smile makes everything feel right.<br><br>
+
+                Through every storm you stand so strong,<br>
+                With endless love my whole life long.<br><br>
+
+                You are my angel from above,<br>
+                The purest heart, the truest love ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Hindi -->
+
+    <div class="poem-card reverse">
+
+        <div class="poem-image">
+            <img src="pinksaree.jpeg">
+        </div>
+
+        <div class="poem-content">
+
+            <h3> 🌸MAA 🌸</h3>
+
+            <p>
+                माँ तेरी ममता सबसे प्यारी,<br>
+                तेरे बिना दुनिया लगती खाली।<br><br>
+
+                तेरी दुआओं से रोशन जीवन,<br>
+                तू ही मेरा पहला आंगन।<br><br>
+
+                हर दर्द में तू साथ निभाती,<br>
+                मेरी खुशियों में मुस्कुराती ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Marathi -->
+
+    <div class="poem-card">
+
+        <div class="poem-image">
+            <img src="greendress.jpeg">
+        </div>
+
+        <div class="poem-content">
+
+            <h3> 🌺 AAI 🌺</h3>
+
+            <p>
+                आई तुझं प्रेम खूप सुंदर,<br>
+                तुझ्यामुळे आयुष्य आनंदभर।<br><br>
+
+                तुझ्या मायेची सावली गोड,<br>
+                तुझ्याविना जगणं थोडं कठीण होतं।<br><br>
+
+                तूच माझी शक्ती आणि आधार,<br>
+                आई तू आहेस माझा संसार ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="gallery" id="gallery">
+
+    <h2>Beautiful Memories 📸</h2>
+
+    <div class="gallery-grid">
+
+        <img src="orangesareeface.jpeg">
+        <img src="samma.jpeg">
+        <img src="mapa.jpeg">
+        <img src="mema.jpeg">
+        <img src="mapaaheart.jpeg">
+        <img src="mapatrip.jpeg">
+
+    </div>
+
+</section>
+
+<!-- Message -->
+
+<section class="message-section" id="message">
+
+    <div class="message-card">
+
+        <h2>You Mean The World To Me ❤️</h2>
+
+        <p>
+            Thank you Mom for your unconditional love,
+            support and care.
+            You are the reason behind my smile.
+            I love you forever and always.
+        </p>
+
+        <button onclick="showFinalMessage()">Click Here 💌</button>
+
+        <h3 id="finalText"></h3>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    Made with Love for the Best Mom in the World 💖
+
+</footer>
+
+<script>
+
+    function showLove(){
+
+        document.getElementById("loveText").innerHTML =
+        "💖 Mom, You Are My Biggest Blessing 💖";
+
+    }
+
+    function showFinalMessage(){
+
+        document.getElementById("finalText").innerHTML =
+        "🌸 Happy Mother's Day To The Best Mom Ever 🌸";
+
+    }
+
+    // Floating Hearts
+
+    const container = document.querySelector('.floating-hearts');
+
+    function createHeart(){
+
+        const heart = document.createElement('div');
+
+        heart.classList.add('heart');
+
+        heart.innerHTML = '💖';
+
+        heart.style.left = Math.random()*100 + 'vw';
+
+        heart.style.animationDuration =
+        Math.random()*3 + 4 + 's';
+
+        heart.style.fontSize =
+        Math.random()*20 + 20 + 'px';
+
+        container.appendChild(heart);
+
+        setTimeout(()=>{
+
+            heart.remove();
+
+        },7000);
+
+    }
+
+    setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
